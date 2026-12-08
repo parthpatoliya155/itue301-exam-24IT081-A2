@@ -1,0 +1,64 @@
+I will give you my college practical instructions.
+
+Create the COMPLETE practical project for me.
+
+Requirements:
+
+Make the project VERY SIMPLE and beginner-friendly.
+Complete ONLY what is required in the practical.
+Do not add unnecessary features.
+Use simple code that I can easily understand and explain in viva.
+Create separate folders:
+frontend
+backend
+Make sure frontend and backend work correctly together.
+Include all required files, dependencies, configurations, and source code.
+Do not give pseudo-code or incomplete code.
+Check for errors, missing imports, missing dependencies, incorrect routes, and configuration problems.
+Project structure should be similar to: 
+
+practical-project/
+├── frontend/
+├── backend/
+├── HOW_TO_RUN.txt
+└── README.md
+Create a HOW_TO_RUN.txt file with VERY SIMPLE step-by-step instructions explaining:
+
+Required software
+How to open the project
+How to install frontend dependencies
+How to install backend dependencies
+How to configure .env, if required
+How to start the backend
+How to start the frontend
+Which URL to open
+How to test the practical
+How to stop the project
+Give exact commands that I can copy and paste.
+
+Also create a short README.md containing:
+
+Practical title
+Objective
+Technologies used
+Features
+Project structure
+How to run
+Important API endpoints, if applicable
+After creating the project, provide:
+
+Simple explanation of how the project works
+Simple explanation of frontend and backend
+Simple explanation of important files
+Testing step 
+IMPORTANT:
+
+I need to finish this practical quickly, so prioritize SIMPLE, WORKING, EASY-TO-EXPLAIN code over advanced architecture.
+
+Make sure the entire project is ready to run.
+
+If possible, create all files in the project workspace so I can directly download/ZIP the complete project.
+
+Here is my practical question/instructions:
+
+[PASTE MY PRACTICAL HERE]
